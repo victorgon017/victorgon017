@@ -12,8 +12,7 @@ Estou concluindo o ensino médio e me preparando para seguir na área de Ciênci
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ## Contato
-[![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=icloud&logoColor=white)](mailto:victorvicgon17@icloud.com)
-
+[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=icloud&logoColor=white)](mailto:victorvicgon17@icloud.com)
 <!--
 **victorgon017/victorgon017** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
