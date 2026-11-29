@@ -1,6 +1,6 @@
 ## Olá, eu sou o Victor!
 🎓 Estudante de Desenvolvimento de Sistemas. <br>
-📖 Atualmente eu estou estudando python e HTML. <br>
+📖 Atualmente eu estou estudando Python, HTML, CSS, Bootstrap e Streamlit. <br>
 🌱 Sempre aprendendo algo novo! <br>
 ## Sobre mim
 Sou estudante de Desenvolvimento de Sistemas pela Etec. <br>
