@@ -4,7 +4,7 @@
 🌱 Sempre aprendendo algo novo! <br>
 ## Sobre mim
 Sou estudante de Desenvolvimento de Sistemas pela Etec. <br>
-Estou concluindo o ensino médio e me preparando para seguir na área de Ciência da Computação.
+Concluí o ensino médio regular e estou me preparando para seguir na área de Ciência da Computação.
 ## 🌐 Meu Portfólio
 
 Acesse meu site pessoal:
