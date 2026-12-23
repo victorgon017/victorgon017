@@ -5,6 +5,11 @@
 ## Sobre mim
 Sou estudante de Desenvolvimento de Sistemas pela Etec. <br>
 Estou concluindo o ensino médio e me preparando para seguir na área de Ciência da Computação.
+## 🌐 Meu Portfólio
+
+Acesse meu site pessoal:
+
+[![Portfólio](https://img.shields.io/badge/Portfólio-Acessar%20site-38bdf8?style=for-the-badge)](https://victorgon017.github.io/Portifolio/)
 ## Tecnologias que estou estudando
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
